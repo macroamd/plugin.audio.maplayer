@@ -73,8 +73,9 @@ Kodi expects `addon.xml` to be directly inside the top-level `plugin.audio.mapla
 plugin.audio.maplayer/
 ├── addon.xml                  # Addon manifest (id, version, metadata)
 ├── default.py                 # Entry point: routing + all screen/action handlers
-├── icon.png / fanart.jpg      # Addon icon and background art
+├── fanart.jpg                 # Addon background art
 ├── resources/
+│   ├── icon.png               # Addon icon
 │   ├── settings.xml           # Add-on settings (music folder, Radio-Browser toggle)
 │   ├── language/
 │   │   ├── resource.language.en_gb/strings.po
